@@ -1,0 +1,60 @@
+name: Fetch IG Images
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    if: ${{ !contains(github.event.head_commit.message, '[skip ci]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download images
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, time
+          items = json.load(open('urls.json', encoding='utf-8'))
+          ok = fail = 0
+          for it in items:
+              p = it['path']
+              if os.path.exists(p) and os.path.getsize(p) > 10000:
+                  ok += 1
+                  continue
+              os.makedirs(os.path.dirname(p), exist_ok=True)
+              for attempt in range(3):
+                  try:
+                      req = urllib.request.Request(it['url'], headers={
+                          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36',
+                          'Referer': 'https://www.instagram.com/'
+                      })
+                      b = urllib.request.urlopen(req, timeout=45).read()
+                      if b[:2] != b'\xff\xd8':
+                          raise ValueError('not jpeg')
+                      if b[-2:] != b'\xff\xd9':
+                          idx = b.rfind(b'\xff\xd9')
+                          if idx < 0 or len(b) - idx > 64:
+                              raise ValueError('truncated jpeg')
+                          b = b[:idx+2]
+                      open(p, 'wb').write(b)
+                      ok += 1
+                      break
+                  except Exception as e:
+                      if attempt == 2:
+                          fail += 1
+                          print('FAIL', p, type(e).__name__, str(e)[:80], flush=True)
+                      time.sleep(1)
+          print('DONE ok=%d fail=%d' % (ok, fail), flush=True)
+          PY
+      - name: Commit images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "chore: fetch images [skip ci]"
+            git push
+          fi
