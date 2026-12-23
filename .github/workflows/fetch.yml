@@ -15,14 +15,14 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, os, urllib.request, time
+          from concurrent.futures import ThreadPoolExecutor, as_completed
           items = json.load(open('urls.json', encoding='utf-8'))
-          ok = fail = 0
-          for it in items:
+          def fetch(it):
               p = it['path']
               if os.path.exists(p) and os.path.getsize(p) > 10000:
-                  ok += 1
-                  continue
+                  return (p, 'skip', os.path.getsize(p))
               os.makedirs(os.path.dirname(p), exist_ok=True)
+              last = ''
               for attempt in range(3):
                   try:
                       req = urllib.request.Request(it['url'], headers={
@@ -38,14 +38,24 @@ jobs:
                               raise ValueError('truncated jpeg')
                           b = b[:idx+2]
                       open(p, 'wb').write(b)
-                      ok += 1
-                      break
+                      return (p, 'ok', len(b))
                   except Exception as e:
-                      if attempt == 2:
-                          fail += 1
-                          print('FAIL', p, type(e).__name__, str(e)[:80], flush=True)
+                      last = '%s:%s' % (type(e).__name__, str(e)[:60])
                       time.sleep(1)
-          print('DONE ok=%d fail=%d' % (ok, fail), flush=True)
+              return (p, 'FAIL', last)
+          ok = fail = skip = 0
+          with ThreadPoolExecutor(max_workers=6) as ex:
+              futs = [ex.submit(fetch, it) for it in items]
+              for i, f in enumerate(as_completed(futs), 1):
+                  p, st, info = f.result()
+                  if st == 'ok': ok += 1
+                  elif st == 'skip': skip += 1
+                  else:
+                      fail += 1
+                      print('FAIL', p, info, flush=True)
+                  if i % 20 == 0:
+                      print('PROGRESS %d/%d ok=%d skip=%d fail=%d' % (i, len(items), ok, skip, fail), flush=True)
+          print('DONE ok=%d skip=%d fail=%d' % (ok, skip, fail), flush=True)
           PY
       - name: Commit images
         run: |
