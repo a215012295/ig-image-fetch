@@ -1,0 +1,257 @@
+{
+ "pairs": [
+  {
+   "id": "01_Nam_Daily_Life",
+   "channel": "Nam Daily Life",
+   "videos": [
+    {
+     "id": "zvFfGELLrjc",
+     "title": "What a Vietnamese Couple Eats on Payday || Nam Daily Life",
+     "channel": "Nam Daily Life",
+     "url": "https://www.youtube.com/watch?v=zvFfGELLrjc"
+    }
+   ],
+   "frames": [],
+   "exact_channel_matches": 1,
+   "dl_errs": [
+    "zvFfGELLrjc:DownloadError:ERROR: [youtube] zvFfGELLrjc: Sign in to confirm you’re not a bot. This helps pr"
+   ]
+  },
+  {
+   "id": "02_Leo_Lily",
+   "channel": "Vietnam Life - Leo & Lily",
+   "videos": [
+    {
+     "id": "NBi37OoMrxc",
+     "title": "The Real Life of Young Vietnamese Newlyweds: No Job, Zero Income, Big Hopes",
+     "channel": "Vietnam Life - Leo & Lily",
+     "url": "https://www.youtube.com/watch?v=NBi37OoMrxc"
+    }
+   ],
+   "frames": [],
+   "exact_channel_matches": 1,
+   "dl_errs": [
+    "NBi37OoMrxc:DownloadError:ERROR: [youtube] NBi37OoMrxc: Sign in to confirm you’re not a bot. This helps pr"
+   ]
+  },
+  {
+   "id": "03_Thuy_Kieu",
+   "channel": "Vợ Chồng Thúy Kiều",
+   "videos": [
+    {
+     "id": "EN-xBAd9Zv4",
+     "title": "Daily Vlog - THUY KIEU COUPLE",
+     "channel": "Vợ Chồng Thúy Kiều",
+     "url": "https://www.youtube.com/watch?v=EN-xBAd9Zv4"
+    }
+   ],
+   "frames": [],
+   "exact_channel_matches": 1,
+   "dl_errs": [
+    "EN-xBAd9Zv4:DownloadError:ERROR: [youtube] EN-xBAd9Zv4: Sign in to confirm you’re not a bot. This helps pr"
+   ]
+  },
+  {
+   "id": "04_Daily_Life_Vietnam",
+   "channel": "Daily Life Vietnam",
+   "videos": [
+    {
+     "id": "1Hwoj3Uspvs",
+     "title": "TRUE LOVE NEVER GROWS OLD! ❤️ A Vietnamese Couple Working Together Through Life!",
+     "channel": " Daily Life Vietnam",
+     "url": "https://www.youtube.com/watch?v=1Hwoj3Uspvs"
+    }
+   ],
+   "frames": [],
+   "exact_channel_matches": 1,
+   "dl_errs": [
+    "1Hwoj3Uspvs:DownloadError:ERROR: [youtube] 1Hwoj3Uspvs: Sign in to confirm you’re not a bot. This helps pr"
+   ]
+  },
+  {
+   "id": "05_Hito_Daisy",
+   "channel": "Hito & Daisy",
+   "videos": [
+    {
+     "id": "qKUJ0WfETsA",
+     "title": "A Cozy Day in Rural Vietnam 🇻🇳｜Vietnamese Couple Real Life",
+     "channel": "Hito & Daisy",
+     "url": "https://www.youtube.com/watch?v=qKUJ0WfETsA"
+    }
+   ],
+   "frames": [],
+   "exact_channel_matches": 1,
+   "dl_errs": [
+    "qKUJ0WfETsA:DownloadError:ERROR: [youtube] qKUJ0WfETsA: Sign in to confirm you’re not a bot. This helps pr"
+   ]
+  },
+  {
+   "id": "06_Dee_Tran",
+   "channel": "Dee Tran Official",
+   "videos": [
+    {
+     "id": "dAdYNUK7jEo",
+     "title": "Interview with Sayaka's \"Love Story\" | Vietnamese - Japanese Couple",
+     "channel": "Dee Tran Official",
+     "url": "https://www.youtube.com/watch?v=dAdYNUK7jEo"
+    },
+    {
+     "id": "eRtiNeK2cfc",
+     "title": "Our Cruise Trip | Vietnamese-Japanese Couple",
+     "channel": "Dee Tran Official",
+     "url": "https://www.youtube.com/watch?v=eRtiNeK2cfc"
+    }
+   ],
+   "frames": [],
+   "exact_channel_matches": 4,
+   "dl_errs": [
+    "dAdYNUK7jEo:DownloadError:ERROR: [youtube] dAdYNUK7jEo: Sign in to confirm you’re not a bot. This helps pr",
+    "eRtiNeK2cfc:DownloadError:ERROR: [youtube] eRtiNeK2cfc: Sign in to confirm you’re not a bot. This helps pr"
+   ]
+  },
+  {
+   "id": "07_Linda_Vlog",
+   "channel": "Linda's Vlog",
+   "videos": [
+    {
+     "id": "srVRZYLv1uc",
+     "title": "#7 Cuộc Sống Hằng Ngày Của Vợ Việt Chồng Mỹ - Cuộc Sống  Ở Mỹ",
+     "channel": "Linda's Vlog",
+     "url": "https://www.youtube.com/watch?v=srVRZYLv1uc"
+    },
+    {
+     "id": "8bKrUemZxGY",
+     "title": "#6 Chồng Mỹ Vợ Việt Đầu Tư Công Sức VÀo Khu Vườn Rau Lớn Cho Gia Đình - Cuộc Sống Mỹ",
+     "channel": "Linda's Vlog",
+     "url": "https://www.youtube.com/watch?v=8bKrUemZxGY"
+    }
+   ],
+   "frames": [],
+   "exact_channel_matches": 4,
+   "dl_errs": [
+    "srVRZYLv1uc:DownloadError:ERROR: [youtube] srVRZYLv1uc: Sign in to confirm you’re not a bot. This helps pr",
+    "8bKrUemZxGY:DownloadError:ERROR: [youtube] 8bKrUemZxGY: Sign in to confirm you’re not a bot. This helps pr"
+   ]
+  },
+  {
+   "id": "08_InVi_Family",
+   "channel": "InVi Family Vlogs",
+   "videos": [
+    {
+     "id": "4Yl3n4Y0g34",
+     "title": "Nhi Ne Banya Deshi Lunch | Aaj Shopping Par Bada Kharcha Ho Gya 😳 ",
+     "channel": "InVi Family Vlogs",
+     "url": "https://www.youtube.com/watch?v=4Yl3n4Y0g34"
+    },
+    {
+     "id": "ETUUsmKZO2g",
+     "title": "My Vietnamese Wife New Aalu- Paratha Recipe So Yummy 😋 | InVi Family Vlogs 🥰",
+     "channel": "InVi Family Vlogs",
+     "url": "https://www.youtube.com/watch?v=ETUUsmKZO2g"
+    }
+   ],
+   "frames": [],
+   "exact_channel_matches": 4,
+   "dl_errs": [
+    "4Yl3n4Y0g34:DownloadError:ERROR: [youtube] 4Yl3n4Y0g34: Sign in to confirm you’re not a bot. This helps pr",
+    "ETUUsmKZO2g:DownloadError:ERROR: [youtube] ETUUsmKZO2g: Sign in to confirm you’re not a bot. This helps pr"
+   ]
+  },
+  {
+   "id": "09_Mini_Nhac",
+   "channel": "Mini & Nhạc",
+   "videos": [
+    {
+     "id": "StLA_z015MM",
+     "title": "Cặp đôi Việt Hàn❤️EP.17_ các ba mẹ gặp nhau lần đầu tiên và sinh nhật bạn gái",
+     "channel": "Mini & Nhạc",
+     "url": "https://www.youtube.com/watch?v=StLA_z015MM"
+    },
+    {
+     "id": "dVsFrihXINM",
+     "title": "Cặp đôi Việt Hàn 👉EP 10.  Đi dạo buổi sáng với người yêu trong vườn thực vật Hàn Quốc",
+     "channel": "Mini & Nhạc",
+     "url": "https://www.youtube.com/watch?v=dVsFrihXINM"
+    }
+   ],
+   "frames": [],
+   "exact_channel_matches": 4,
+   "dl_errs": [
+    "StLA_z015MM:DownloadError:ERROR: [youtube] StLA_z015MM: Sign in to confirm you’re not a bot. This helps pr",
+    "dVsFrihXINM:DownloadError:ERROR: [youtube] dVsFrihXINM: Sign in to confirm you’re not a bot. This helps pr"
+   ]
+  },
+  {
+   "id": "10_Viet_My_Couple",
+   "channel": "VIET MY COUPLE",
+   "videos": [
+    {
+     "id": "LE-22No1yEE",
+     "title": "Đi xuất khẩu lao động, chàng trai Việt lấy được vợ Tây xinh đẹp",
+     "channel": "VIET MY COUPLE",
+     "url": "https://www.youtube.com/watch?v=LE-22No1yEE"
+    },
+    {
+     "id": "jrFB3U3ntGY",
+     "title": "Cô gái Việt lấy chồng Canada, về làm dâu được bố chồng Tây tặng son môi, dọn giường cho ngủ mỗi tối",
+     "channel": "VIET MY COUPLE",
+     "url": "https://www.youtube.com/watch?v=jrFB3U3ntGY"
+    }
+   ],
+   "frames": [],
+   "exact_channel_matches": 4,
+   "dl_errs": [
+    "LE-22No1yEE:DownloadError:ERROR: [youtube] LE-22No1yEE: Sign in to confirm you’re not a bot. This helps pr",
+    "jrFB3U3ntGY:DownloadError:ERROR: [youtube] jrFB3U3ntGY: Sign in to confirm you’re not a bot. This helps pr"
+   ]
+  },
+  {
+   "id": "11_Ket_Noi_Yeu_Thuong",
+   "channel": "Kết nối yêu thương",
+   "videos": [
+    {
+     "id": "17rNKmW5b5w",
+     "title": "38 | Thắm Ghép Đôi DỰNG VỢ GẢ CHỒNG cho Chị MON U52 ở Vũng Tàu CHEM CHÉP chưa kẹp XÚC XÍCH",
+     "channel": "Kết Nối Yêu Thương",
+     "url": "https://www.youtube.com/watch?v=17rNKmW5b5w"
+    },
+    {
+     "id": "9Ki3MYQeaQw",
+     "title": "56 | Thắm Ghép Đôi DỰNG VỢ GẢ CHỒNG cho Chị THANH NGỌC 38 ở TPHCM và Anh SĨ VĂN U45 ở An Giang",
+     "channel": "Kết Nối Yêu Thương",
+     "url": "https://www.youtube.com/watch?v=9Ki3MYQeaQw"
+    }
+   ],
+   "frames": [],
+   "exact_channel_matches": 4,
+   "dl_errs": [
+    "17rNKmW5b5w:DownloadError:ERROR: [youtube] 17rNKmW5b5w: Sign in to confirm you’re not a bot. This helps pr",
+    "9Ki3MYQeaQw:DownloadError:ERROR: [youtube] 9Ki3MYQeaQw: Sign in to confirm you’re not a bot. This helps pr"
+   ]
+  },
+  {
+   "id": "12_Tuyen_Ha_Giang",
+   "channel": "Tuyên Hà Giang",
+   "videos": [
+    {
+     "id": "zAxQFIyKRkc",
+     "title": "Vietnam's Hottest Couple! Disabled Husband and His Beautiful, 18-Years-Younger Wife Ha My",
+     "channel": "Tuyên Hà Giang",
+     "url": "https://www.youtube.com/watch?v=zAxQFIyKRkc"
+    },
+    {
+     "id": "W_as7XpkHgE",
+     "title": "Độc Lạ Chuyện Tình của Chàng Trai Khuyết Tật và Cô Vợ Xinh Như Hoa Hậu Hot Nhất Việt Nam",
+     "channel": "Tuyên Hà Giang",
+     "url": "https://www.youtube.com/watch?v=W_as7XpkHgE"
+    }
+   ],
+   "frames": [],
+   "exact_channel_matches": 4,
+   "dl_errs": [
+    "zAxQFIyKRkc:DownloadError:ERROR: [youtube] zAxQFIyKRkc: Sign in to confirm you’re not a bot. This helps pr",
+    "W_as7XpkHgE:DownloadError:ERROR: [youtube] W_as7XpkHgE: Sign in to confirm you’re not a bot. This helps pr"
+   ]
+  }
+ ]
+}
