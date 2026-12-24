@@ -1,0 +1,10 @@
+name: lemon8_tw
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run collect TW
+        run: python lemon8_tw.py
