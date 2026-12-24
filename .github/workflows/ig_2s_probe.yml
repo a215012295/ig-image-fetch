@@ -1,0 +1,20 @@
+name: ig_2s_probe
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'ig_2s_probe.py'
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: python ig_2s_probe.py
+      - name: commit
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git commit -m "ig_2s_probe results" || true
+          git push
