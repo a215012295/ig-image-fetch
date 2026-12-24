@@ -97,6 +97,8 @@ def download(task):
     out = {'mode': 'download', 'ok': 0, 'fail': 0, 'errors': {}}
     def one(it):
         p = it['path']
+        if '.mp4' in it['url']:
+            return (p, 'skip')
         if os.path.exists(p) and os.path.getsize(p) > 5000:
             return (p, 'skip')
         os.makedirs(os.path.dirname(p) or '.', exist_ok=True)
@@ -106,8 +108,13 @@ def download(task):
                 req = urllib.request.Request(it['url'], headers={
                     'User-Agent': UA_WEB, 'Referer': 'https://www.instagram.com/'})
                 b = urllib.request.urlopen(req, timeout=45).read()
-                if b[:2] != b'\xff\xd8' and b[:8] != b'\x89PNG\r\n\x1a\n':
+                is_jpg = b[:2] == b'\xff\xd8'
+                is_png = b[:8] == b'\x89PNG\r\n\x1a\n'
+                is_webp = b[:4] == b'RIFF' and b[8:12] == b'WEBP'
+                if not (is_jpg or is_png or is_webp):
                     raise ValueError('not image')
+                if is_webp and not p.lower().endswith('.webp'):
+                    p = os.path.splitext(p)[0] + '.webp'
                 with open(p, 'wb') as f:
                     f.write(b)
                 return (p, 'ok')
