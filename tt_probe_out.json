@@ -1,0 +1,30 @@
+{
+ "ydl_version": "2026.12.12",
+ "tag": {
+  "len": 396490,
+  "uni": 1,
+  "video_links": 0,
+  "sig": 104,
+  "head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>TikTok - Make Your Day</title>\n    <meta "
+ },
+ "discover": {
+  "len": 402699,
+  "uni": 1,
+  "video_links": 0,
+  "sig": 117,
+  "head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>TikTok - Make Your Day</title>\n    <meta "
+ },
+ "search_page": {
+  "len": 389336,
+  "uni": 1,
+  "video_links": 0,
+  "sig": 69,
+  "head": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>TikTok - Make Your Day</title>\n    <meta "
+ },
+ "search_chinese selfie": {
+  "err": "NoSupportingHandlers Unable to handle request: Unsupported url scheme: \"tiktoksearch\" (requests, urllib)"
+ },
+ "search_asian girl selfie": {
+  "err": "NoSupportingHandlers Unable to handle request: Unsupported url scheme: \"tiktoksearch\" (requests, urllib)"
+ }
+}
