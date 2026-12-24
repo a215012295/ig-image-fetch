@@ -1,357 +1,41 @@
 {
- "mode": "discover",
- "posts": {
-  "BoOmEFeFKr8": {
-   "status": 200,
-   "route": "comet.igweb.PolarisLoggedOutDesktopWWWPostRoute",
-   "source": "embedded_json",
-   "gated": false,
-   "url": "https://www.instagram.com/p/BoOmEFeFKr8/?hl=en",
-   "shortcode": "BoOmEFeFKr8",
-   "username": "sohee.kong",
-   "like_count": 26031,
-   "comment_count": 353,
-   "caption": "4th anniversary🤵👰\n#제주부부",
-   "alt_text": "Photo by 제주부부🪻 on September 27, 2018.",
-   "media_urls": [
-    "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/655834616_18574759276000831_4711704053906761504_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MTg3NzYwNTQ4NjY3MzYwODU1Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&_nc_aid=0&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrcnM5Z0cifQ%3D%3D&_nc_ohc=cQ-UH4pGrQUQ7kNvwHJQApm&_nc_oc=AdrXt_SyaY8uFb98ipdIiOGdx5EyztNs3_PBtjER-kiQHNmzm8yiu1PquNXMlKY_dS8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=fadIujNAYULCq4OncmPdtQ&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWjmiVLUMTasiuCX5xa2iffZtgOMWom46bDNVPc4ezxtg&oe=6B327E1F",
-    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/651065980_18316097014267097_5860903989939038672_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MTg3NzYwNTQ4ODE0MTUzNjk3Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrcnM5Z0cifQ%3D%3D&_nc_ohc=GllY5PAGMQsQ7kNvwHvOTGD&_nc_oc=AdovOBi5kDhnbX-kCTuztJqIQLXgMCMaFCwIazCAUZES-9wWggrJFpMmQCtvLodzoMM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=fadIujNAYULCq4OncmPdtQ&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVDooaAkucE1EzaRkuQwfgXoFBy_6FnKBJgWtKYPdKKKQ&oe=6B328CA5",
-    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/653663601_18328384927216934_1504114040876157619_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=MTg3NzYwNTQ4ODg4ODM1MDI0Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrcnM5Z0cifQ%3D%3D&_nc_ohc=E4D1SahKF78Q7kNvwHjKitv&_nc_oc=AdotrZWCfxZYSsyaRiKuDfM4Q0J51EIuWt_h9W9jwNskvaDLzhujS5Ha0OCyaBEGpJs&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=fadIujNAYULCq4OncmPdtQ&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQW5FK9ei8X5q8D11KL-jFKU8Ukc8YsIrip1NwwExbfjpg&oe=6B328236",
-    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/652786322_18358334323229854_2076175574617038592_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=MTg3NzYwNTQ4NzE4NTMwNDc1Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrcnM5Z0cifQ%3D%3D&_nc_ohc=kG6j_usZPdkQ7kNvwGeTdrA&_nc_oc=Ado-jILjLaPTkyiExrhktg1Tj9KSv7H8mIlA5FF6bJWnqXz0U8BqPdX1qFy8n66S61M&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=fadIujNAYULCq4OncmPdtQ&_nc_ss=7b70f&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVVcTEhuJ2cj4R2mb0xN03gZajrm0sxtksPZJYUA_qHuw&oe=6B32A47F"
-   ],
-   "posted_at": "2018-09-27T11:33:59Z",
-   "hashtags": [
-    "제주부부"
-   ],
-   "media_count": 4,
-   "timeline": [
-    {
-     "username": "sohee.kong",
-     "shortcode": "BoOmEFeFKr8",
-     "url": "https://www.instagram.com/p/BoOmEFeFKr8/",
-     "alt": "Photo by 제주부부🪻 on December 06, 2026."
-    },
-    {
-     "username": "sohee.kong",
-     "shortcode": "DgfQTpQEl1F",
-     "url": "https://www.instagram.com/p/DgfQTpQEl1F/",
-     "alt": "Photo by 제주부부🪻 on December 03, 2026."
-    },
-    {
-     "username": "sohee.kong",
-     "shortcode": "DdOdCaLmtGT",
-     "url": "https://www.instagram.com/p/DdOdCaLmtGT/",
-     "alt": "Photo by 제주부부🪻 on September 13, 2026."
-    },
-    {
-     "username": "sohee.kong",
-     "shortcode": "DY9jmhFEmsh",
-     "url": "https://www.instagram.com/p/DY9jmhFEmsh/",
-     "alt": "Photo by 제주부부🪻 on May 30, 2026."
-    },
-    {
-     "username": "sohee.kong",
-     "shortcode": "DY7Aju8Shln",
-     "url": "https://www.instagram.com/p/DY7Aju8Shln/",
-     "alt": "Photo by 제주부부🪻 on May 29, 2026."
-    },
-    {
-     "username": "sohee.kong",
-     "shortcode": "DXWm5cXksUf",
-     "url": "https://www.instagram.com/p/DXWm5cXksUf/",
-     "alt": "Photo by 제주부부🪻 on April 20, 2026."
-    },
-    {
-     "username": "sohee.kong",
-     "shortcode": "DWv9WnhksmH",
-     "url": "https://www.instagram.com/p/DWv9WnhksmH/",
-     "alt": "Photo by 제주부부🪻 on April 05, 2026."
-    },
-    {
-     "username": "sohee.kong",
-     "shortcode": "DWlozA4kliU",
-     "url": "https://www.instagram.com/p/DWlozA4kliU/",
-     "alt": "Photo by 제주부부🪻 on April 01, 2026."
-    },
-    {
-     "username": "sohee.kong",
-     "shortcode": "DWWM1dSElnT",
-     "url": "https://www.instagram.com/p/DWWM1dSElnT/",
-     "alt": "Photo by 제주부부🪻 on March 26, 2026."
-    }
-   ]
-  },
-  "BNyE0IghFcv": {
-   "status": 200,
-   "route": "comet.igweb.PolarisLoggedOutDesktopWWWPostRoute",
-   "source": "embedded_json",
-   "gated": false,
-   "url": "https://www.instagram.com/p/BNyE0IghFcv/?hl=en",
-   "shortcode": "BNyE0IghFcv",
-   "username": "bonpon511",
-   "like_count": 5958,
-   "comment_count": 252,
-   "caption": "IKEAに行くときは青い服を着たくなります\n#couple #over60 #fashion #coordinate #outfit #ootd #instafashion #instaoutfit #instagramjapan #whitehair #silverhair #greyhair #夫婦 #60代 #ファッション #コーディネート #グレイヘア #白髪 #共白髪",
-   "alt_text": "Photo by bon・pon on December 08, 2016.",
-   "media_urls": [
-    "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/641309676_18563346178049044_7133995360752228410_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=MTQwMTIwMzYwODc5OTk1ODgzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrcnM5Z0cifQ%3D%3D&_nc_ohc=OEUvbjKP7JkQ7kNvwEBrNbW&_nc_oc=Ado6V5fm_nWe1hnkMAygF2MHfcKYyqs46evf92aeIdU6ibMGGM_m_GhOVsFNZp2-EjM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=QpYGtiwNKCf8rINYTUxZag&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWwTiJVWCT6hXKQ2aqROCNruSg16Wbg46nT1x0tG1Wegw&oe=6B329F32"
-   ],
-   "posted_at": "2016-12-09T04:08:28Z",
-   "hashtags": [
-    "couple",
-    "over60",
-    "fashion",
-    "coordinate",
-    "outfit",
-    "ootd",
-    "instafashion",
-    "instaoutfit",
-    "instagramjapan",
-    "whitehair",
-    "silverhair",
-    "greyhair",
-    "夫婦",
-    "60代",
-    "ファッション",
-    "コーディネート",
-    "グレイヘア",
-    "白髪",
-    "共白髪"
-   ],
-   "media_count": 1,
-   "timeline": [
-    {
-     "username": "bonpon511",
-     "shortcode": "BNyE0IghFcv",
-     "url": "https://www.instagram.com/p/BNyE0IghFcv/",
-     "alt": "Photo by bon・pon on December 16, 2026. May be an image of text."
-    },
-    {
-     "username": "bonpon511",
-     "shortcode": "DgpUr0dkjSb",
-     "url": "https://www.instagram.com/p/DgpUr0dkjSb/",
-     "alt": "Photo by bon・pon on December 07, 2026."
-    },
-    {
-     "username": "bonpon511",
-     "shortcode": "DgpJdT-EuzS",
-     "url": "https://www.instagram.com/p/DgpJdT-EuzS/",
-     "alt": "Photo by bon・pon on December 07, 2026."
-    },
-    {
-     "username": "bonpon511",
-     "shortcode": "DghhiKjErMJ",
-     "url": "https://www.instagram.com/p/DghhiKjErMJ/",
-     "alt": "Photo by bon・pon on December 04, 2026."
-    },
-    {
-     "username": "bonpon511",
-     "shortcode": "DgTsAMKiQ5e",
-     "url": "https://www.instagram.com/p/DgTsAMKiQ5e/",
-     "alt": "Photo by bon・pon on November 28, 2026."
-    },
-    {
-     "username": "bonpon511",
-     "shortcode": "DgEsU2Akonk",
-     "url": "https://www.instagram.com/p/DgEsU2Akonk/",
-     "alt": "Photo by bon・pon on November 22, 2026. May be an image of text."
-    },
-    {
-     "username": "bonpon511",
-     "shortcode": "Df4Lpu_krbU",
-     "url": "https://www.instagram.com/p/Df4Lpu_krbU/",
-     "alt": "Photo by bon・pon on November 18, 2026."
-    },
-    {
-     "username": "bonpon511",
-     "shortcode": "DfgEZK-EksU",
-     "url": "https://www.instagram.com/p/DfgEZK-EksU/",
-     "alt": "Photo by bon・pon on November 08, 2026."
-    },
-    {
-     "username": "bonpon511",
-     "shortcode": "DfZfc9viSSP",
-     "url": "https://www.instagram.com/p/DfZfc9viSSP/",
-     "alt": "Photo by bon・pon on November 06, 2026. May be an image of text."
-    }
-   ]
-  },
-  "Dcik-X8TCNY": {
-   "status": 200,
-   "route": "comet.igweb.PolarisLoggedOutDesktopWWWPostRoute",
-   "source": "embedded_json",
-   "gated": false,
-   "url": "https://www.instagram.com/p/Dcik-X8TCNY/?hl=en",
-   "shortcode": "Dcik-X8TCNY",
-   "username": "bad__boy__no__girls__123",
-   "like_count": 28,
-   "comment_count": 0,
-   "caption": "A young Indian couple taking a close-up selfie outdoors on a paved road next to green bushes with small red flowers. The woman has long wavy dark brown hair, soft makeup, and is wearing a maroon spaghetti-strap top with a thin brown bag strap over her shoulder. The man has medium-length dark hair, light stubble, and is wearing a black leather jacket over a brown t-shirt.\n\nTop panel: The man is kissing the woman on her left cheek while she looks at the camera with a soft smile and slight head tilt. Her right arm is extended holding the phone for the selfie.\n\nBottom panel: The woman is kissing the man on his left cheek while he smiles with eyes closed. Same selfie angle and clothing.\n\nNatural daylight, realistic photography style, intimate and romantic mood, high detail, sharp focus on faces.\n\n👀🌹😍___🌹___😍__🌍#mausamnemujhpeaisajadukardiya😍🤩🌧️🌧️😍❣️🤟🏻🥰😍🤗❤️😘😘😘 #perú",
-   "alt_text": "Photo by jharkhandi__boy__09 on August 27, 2026.",
-   "media_urls": [
-    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/788837788_17959780143197497_2239540231157426882_n.webp?_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3MjkwMDQzNzI4Mzg0MDg1Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0dwTC0ifQ%3D%3D&_nc_ohc=OmT0DuIBw_oQ7kNvwHTkxVy&_nc_oc=Adpb1IAYyxP2dkqv28azgx3hGRxlXOLanNR6qAP3tF2zdFxzmLVElxPv4CrZKlCesUM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=jPcqQyqVfcH_R9PQJ620Hg&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWghxShyNEwZ1LkULdiShi3BB9dIIEV_aur57E4WIsSLA&oe=6B329140"
-   ],
-   "posted_at": "2026-08-27T10:31:04Z",
-   "hashtags": [
-    "mausamnemujhpeaisajadukardiya",
-    "perú"
-   ],
-   "media_count": 1,
-   "timeline": [
-    {
-     "username": "bad__boy__no__girls__123",
-     "shortcode": "Dcik-X8TCNY",
-     "url": "https://www.instagram.com/p/Dcik-X8TCNY/",
-     "alt": "Video by my life maa papa love on December 19, 2026. May be an image of one or more people, people smiling, dress, sundress, road and text."
-    },
-    {
-     "username": "pagli__baby__143_10k",
-     "shortcode": "Dg78WpJk_pi",
-     "url": "https://www.instagram.com/p/Dg78WpJk_pi/",
-     "alt": "Photo by my life maa papa love on December 14, 2026."
-    },
-    {
-     "username": "pagli__baby__143_10k",
-     "shortcode": "DgM1A7yk6eE",
-     "url": "https://www.instagram.com/p/DgM1A7yk6eE/",
-     "alt": "Photo by my life maa papa love on November 26, 2026."
-    },
-    {
-     "username": "pagli__baby__143_10k",
-     "shortcode": "Df4C_wSn4c2",
-     "url": "https://www.instagram.com/p/Df4C_wSn4c2/",
-     "alt": "Photo by my life maa papa love on November 18, 2026. May be an image of text."
-    },
-    {
-     "username": "pagli__baby__143_10k",
-     "shortcode": "Df1rqPZk9LW",
-     "url": "https://www.instagram.com/p/Df1rqPZk9LW/",
-     "alt": "Photo by my life maa papa love on November 17, 2026."
-    },
-    {
-     "username": "pagli__baby__143_10k",
-     "shortcode": "Df1OVt4k6eQ",
-     "url": "https://www.instagram.com/p/Df1OVt4k6eQ/",
-     "alt": "Photo by my life maa papa love on November 16, 2026."
-    },
-    {
-     "username": "bad__boy__no__girls__123",
-     "shortcode": "DfzKKuQjZ57",
-     "url": "https://www.instagram.com/p/DfzKKuQjZ57/",
-     "alt": "Photo by jharkhandi__boy__09 on November 16, 2026."
-    },
-    {
-     "username": "pagli__baby__143_10k",
-     "shortcode": "Dfr2Su-H-ZI",
-     "url": "https://www.instagram.com/p/Dfr2Su-H-ZI/",
-     "alt": "Photo by my life maa papa love on November 13, 2026."
-    }
-   ]
-  },
-  "B8K_2l9HKe2": {
-   "status": 200,
-   "route": "comet.igweb.PolarisLoggedOutDesktopWWWPostRoute",
-   "source": "embedded_json",
-   "gated": false,
-   "url": "https://www.instagram.com/p/B8K_2l9HKe2/?hl=en",
-   "shortcode": "B8K_2l9HKe2",
-   "username": "ro_rang_m",
-   "like_count": 175,
-   "comment_count": 9,
-   "caption": "애인이랑 한 컷😘\n.\n✨제작 원하시면 DM 주세요✨\n.\n.\n#낙서 #사이툴 #그림 #드로잉 #친구 #커플 #친구들이랑 #커플사진 #일상 #그려드립니다 #디지털드로잉 #깔끔한 #이벤트 #선물 #기념일선물 #팔로우 #그림계정맞팔 #맞팔 #인물일러스트 #일러스트 #일러스트그램 #illustration #illust #painting #drawing #friends #couple #picture",
-   "alt_text": "Photo by 로랑 on February 04, 2020.",
-   "media_urls": [
-    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/633653634_18332438092172798_2646710712708088327_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=MjIzNjg4MDk5MzQ3ODU1MTQ3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTI0OS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=EnM4HZSxLooQ7kNvwGo6oc-&_nc_oc=AdoGJfAoYbFObku-V0yKa6rCaFPredmmL4BGEuiM5cXcRyO040JkPfCEica5s9D9cwA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=NAmN6O4G6hU9O0PmsfQj7Q&_nc_ss=7b70f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWD4R7AWuE4z7V0EKk8jEpLgDD5B6f8eZ1MG_XsTqLvhg&oe=6B3293CA"
-   ],
-   "posted_at": "2020-02-05T04:30:15Z",
-   "hashtags": [
-    "낙서",
-    "사이툴",
-    "그림",
-    "드로잉",
-    "친구",
-    "커플",
-    "친구들이랑",
-    "커플사진",
-    "일상",
-    "그려드립니다",
-    "디지털드로잉",
-    "깔끔한",
-    "이벤트",
-    "선물",
-    "기념일선물",
-    "팔로우",
-    "그림계정맞팔",
-    "맞팔",
-    "인물일러스트",
-    "일러스트",
-    "일러스트그램",
-    "illustration",
-    "illust",
-    "painting",
-    "drawing",
-    "friends",
-    "couple",
-    "picture"
-   ],
-   "media_count": 1,
-   "timeline": [
-    {
-     "username": "ro_rang_m",
-     "shortcode": "B8K_2l9HKe2",
-     "url": "https://www.instagram.com/p/B8K_2l9HKe2/",
-     "alt": "Photo by 로랑 on July 23, 2024."
-    },
-    {
-     "username": "ro_rang_m",
-     "shortcode": "C9uRqfmvjcO",
-     "url": "https://www.instagram.com/p/C9uRqfmvjcO/",
-     "alt": "Photo by 로랑 on July 22, 2024."
-    },
-    {
-     "username": "ro_rang_m",
-     "shortcode": "C9sF8noPS_f",
-     "url": "https://www.instagram.com/p/C9sF8noPS_f/",
-     "alt": "Photo by 로랑 on July 21, 2024."
-    },
-    {
-     "username": "ro_rang_m",
-     "shortcode": "C9o-_Hwv6L6",
-     "url": "https://www.instagram.com/p/C9o-_Hwv6L6/",
-     "alt": "Photo by 로랑 on July 20, 2024."
-    },
-    {
-     "username": "ro_rang_m",
-     "shortcode": "C9mKiVHPdkW",
-     "url": "https://www.instagram.com/p/C9mKiVHPdkW/",
-     "alt": "Photo by 로랑 on July 19, 2024."
-    },
-    {
-     "username": "ro_rang_m",
-     "shortcode": "CvmWtyyu0f8",
-     "url": "https://www.instagram.com/p/CvmWtyyu0f8/",
-     "alt": "Photo by 로랑 on August 06, 2023."
-    },
-    {
-     "username": "ro_rang_m",
-     "shortcode": "CrnVqORulTk",
-     "url": "https://www.instagram.com/p/CrnVqORulTk/",
-     "alt": "Photo by 로랑 on April 29, 2023."
-    },
-    {
-     "username": "ro_rang_m",
-     "shortcode": "CrI3rAYro-G",
-     "url": "https://www.instagram.com/p/CrI3rAYro-G/",
-     "alt": "Photo by 로랑 on April 17, 2023."
-    },
-    {
-     "username": "ro_rang_m",
-     "shortcode": "Cq17_mBLalT",
-     "url": "https://www.instagram.com/p/Cq17_mBLalT/",
-     "alt": "Photo by 로랑 on April 09, 2023."
-    }
-   ]
-  }
- },
- "errors": {}
+ "mode": "download",
+ "ok": 87,
+ "fail": 34,
+ "errors": {
+  "asia_selfie_ig/C2uXVDURhxG_00.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/Dcik-X8TCNY_00.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DdOdCaLmtGT_04.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DdOdCaLmtGT_11.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DdOdCaLmtGT_09.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/Dg78WpJk_pi_00.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/Dg78WpJk_pi_01.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/Dg78WpJk_pi_02.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/Dg78WpJk_pi_03.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/Dg78WpJk_pi_05.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/Dg78WpJk_pi_04.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/Dg78WpJk_pi_06.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/Dg78WpJk_pi_07.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/Dg78WpJk_pi_08.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/Dg78WpJk_pi_09.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DgM1A7yk6eE_00.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/Dg78WpJk_pi_10.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DgM1A7yk6eE_01.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DgM1A7yk6eE_02.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DgM1A7yk6eE_03.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DghhiKjErMJ_01.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DghhiKjErMJ_02.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DghhiKjErMJ_03.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DghhiKjErMJ_05.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DghhiKjErMJ_04.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DghhiKjErMJ_06.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DghhiKjErMJ_08.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DgpJdT-EuzS_00.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DgpJdT-EuzS_08.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DgpUr0dkjSb_05.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DgpUr0dkjSb_04.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DgpUr0dkjSb_06.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DgpUr0dkjSb_07.jpg": "FAIL:ValueError:not image",
+  "asia_selfie_ig/DgpUr0dkjSb_08.jpg": "FAIL:ValueError:not image"
+ }
 }
