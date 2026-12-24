@@ -4,12 +4,10 @@ UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 HDR = {'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'en-US,en;q=0.9'}
 
 KWS = [
-    'chinese guy selfie', 'asian boy selfie', 'sg boy selfie', 'singapore men selfie',
-    'malaysian boy selfie', 'china boy selfie', 'selfie dump', 'photo dump selfie',
-    'about me selfie', 'introducing myself', 'hi lemon8', 'no makeup look',
-    'bare faced', 'daily selfie', 'iphone selfie', 'digicam selfie',
-    'self portrait', 'candid selfie', 'random selfie', 'chinese girl daily',
-    'asian men portrait', 'singapore boy', 'malaysian boy', 'chinese boy daily',
+    'chinese male selfie', 'asian guy portrait', 'sg guy selfie', 'singapore guy selfie',
+    'malaysian guy selfie', 'chinese man selfie', 'asian men selfie', 'face reveal boy',
+    'boy selfie', 'men selfie singapore', 'chinese boy portrait', 'guy selfie asian',
+    'selfie time guy', 'male selfie no makeup', 'young man selfie asian',
 ]
 
 seen = {}
