@@ -1,0 +1,18 @@
+name: IgProbe10
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe IG popular and embed with Googlebot
+        run: python ig_probe10.py
+      - name: Commit result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ig_probe10_out.json gb_embed_dcik.html
+          if git diff --cached --quiet; then echo "nothing"; else git commit -m "chore: ig probe10 [skip ci]"; git push; fi
