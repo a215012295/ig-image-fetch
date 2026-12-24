@@ -1,0 +1,17 @@
+name: lemon8_probe
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run probe
+        run: python lemon8_probe.py
+      - name: Commit result
+        run: |
+          git config user.name bot
+          git config user.email bot@github.com
+          git add out/lemon8_probe.json
+          git commit -m "probe result" || true
+          git push
