@@ -1,0 +1,41 @@
+{
+ "picuki_profile": {
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "picuki_tag": {
+  "err": "HTTP Error 404: Not Found"
+ },
+ "imginn": {
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "pixwox": {
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "oembed_reel": {
+  "status": 200,
+  "len": 10434,
+  "shortcodes": 0,
+  "sample": [],
+  "scontent": 2,
+  "head": "{\"version\":\"1.0\",\"title\":\"Esquire Nights\\uff5cA Little Closer \\n\\n\\u591c\\u665a\\u7684\\u7cbe\\u5f69\\uff"
+ },
+ "google": {
+  "status": 200,
+  "len": 94428,
+  "shortcodes": 0,
+  "sample": [],
+  "scontent": 0,
+  "head": "<!DOCTYPE html><html lang=\"en\"><head><title>Google Search</title><style>body{background-color:var(--"
+ },
+ "bing": {
+  "status": 200,
+  "len": 121755,
+  "shortcodes": 0,
+  "sample": [],
+  "scontent": 0,
+  "head": "<!DOCTYPE html><html dir=\"ltr\" lang=\"en\" xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:We"
+ },
+ "duck": {
+  "err": "<urlopen error timed out>"
+ }
+}
