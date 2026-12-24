@@ -5,39 +5,25 @@ HDR = {'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml', 'Accept-La
 
 u = 'https://www.lemon8-app.com/discover/chinese%20selfie?region=sg'
 html = urllib.request.urlopen(urllib.request.Request(u, headers=HDR), timeout=25).read().decode('utf-8', 'replace')
+print('HTML len', len(html))
+for tok in ['groupId', 'imageList', '__deferred_promise', 'tiktokcdn', 'lemon8cdn', '/@', '$DiscoverData']:
+    print('TOK', tok, html.count(tok))
+scripts = re.findall(r'<script[^>]*>(.*?)</script>', html, re.S)
+print('SCRIPTS', len(scripts))
+for i, s in enumerate(scripts):
+    if len(s) > 500:
+        print('  SCRIPT', i, 'len', len(s), 'head', repr(s[:150]))
+i = html.find('groupId')
+print('GROUPID CTX', repr(html[max(0, i-200):i+600]))
 m = re.search(r'<script type="application/json" data-ttark="__remixContext">(.*?)</script>', html, re.S)
-d = json.loads(urllib.parse.unquote(m.group(1)))
+raw = urllib.parse.unquote(m.group(1))
+print('CONTEXT len', len(raw), 'groupId', raw.count('groupId'), 'imageList', raw.count('imageList'))
+d = json.loads(raw)
 ld = d['state']['loaderData']['routes/discover.$keyword']
-for k, v in ld.items():
-    if k.startswith('$DiscoverData') or k.startswith('$DiscoverClassifyHotWords'):
-        print('===', k, type(v).__name__, len(v) if hasattr(v, '__len__') else '')
-        if isinstance(v, dict):
-            for k2, v2 in v.items():
-                print('  ', k2, type(v2).__name__, len(v2) if hasattr(v2, '__len__') else '', str(v2)[:160])
-        else:
-            print('  ', str(v)[:600])
-
-# recursively find dicts with groupId
-def walk(obj, path=''):
-    found = []
-    if isinstance(obj, dict):
-        if 'groupId' in obj:
-            found.append((path, obj))
-        for k, v in obj.items():
-            found += walk(v, path + '/' + str(k))
-    elif isinstance(obj, list):
-        for i, v in enumerate(obj):
-            found += walk(v, path + '/' + str(i))
-    return found
-
-f = walk(ld)
-print('=== POST OBJECTS', len(f))
-seen = set()
-for p, o in f:
-    if o['groupId'] in seen: continue
-    seen.add(o['groupId'])
-    print(' ', p[:100], '|', o['groupId'], '|', str(o.get('author', {}).get('linkName') if isinstance(o.get('author'), dict) else o.get('author'))[:30], '|', str(o.get('title'))[:50], '| imgs', len(o.get('imageList') or []))
-    if len(seen) == 3:
-        print('  SAMPLE KEYS', list(o.keys()))
-        print('  SAMPLE', json.dumps(o, ensure_ascii=False)[:1800])
-        break
+print('LD', {k: (type(v).__name__, len(v) if hasattr(v, '__len__') else '') for k, v in ld.items()})
+gpt = ld.get('$DiscoverGPTContent+chinese%20selfie')
+print('GPT', str(gpt)[:1000])
+# deferred promise in full context?
+print('DEFERRED', raw.count('__deferred_promise'))
+for mm in re.finditer(r'__deferred_promise:([^"\\]+)', raw):
+    print('  PROMISE', mm.group(1)[:100])
