@@ -1,0 +1,59 @@
+{
+ "bing_rss_0": {
+  "len": 4961,
+  "shortcodes": 0,
+  "sample": [],
+  "titles": [
+   "Bing: site:instagram.com/p/ \"couple selfie\" asian",
+   "site:instagram.com/p/ \"couple selfie\" asian",
+   "COUPLE Definition &amp; Meaning - Merriam-Webster",
+   "COUPLE | English meaning - Cambridge Dictionary",
+   "Couple - Wikipedia"
+  ]
+ },
+ "bing_rss_1": {
+  "len": 5130,
+  "shortcodes": 0,
+  "sample": [],
+  "titles": [
+   "Bing: site:instagram.com/p/ \"커플 셀카\"",
+   "site:instagram.com/p/ \"커플 셀카\"",
+   "WEPCO Federal Credit Union",
+   "Login · WEPCO FCU - Wepco Federal Credit Union",
+   "Employment Opportunities with WEPCO Federal Credit Union"
+  ]
+ },
+ "bing_rss_2": {
+  "len": 3593,
+  "shortcodes": 0,
+  "sample": [],
+  "titles": [
+   "Bing: site:instagram.com/p/ \"情侣自拍\"",
+   "site:instagram.com/p/ \"情侣自拍\"",
+   "Home page | Dollarama website",
+   "Home - Dollarama",
+   "Dollarama - Wikipedia"
+  ]
+ },
+ "bing_rss_3": {
+  "len": 5670,
+  "shortcodes": 0,
+  "sample": [],
+  "titles": [
+   "Bing: site:instagram.com/p/ \"selfie\" \"my love\" korean japanese",
+   "site:instagram.com/p/ \"selfie\" \"my love\" korean japanese",
+   "Selfie - Wikipedia",
+   "SELFIE Definition &amp; Meaning - Merriam-Webster",
+   "How to Take Good Selfies: 15 Tips for Perfect Portraits - wikiHow"
+  ]
+ },
+ "jina_search": {
+  "err": "HTTP Error 401: Unauthorized"
+ },
+ "jina_google": {
+  "len": 5180,
+  "shortcodes": 0,
+  "sample": [],
+  "head": "Title: site:instagram.com/p/ \"couple selfie\" asian - Google Search\n\nURL Source: https://www.google.com/search?q=site:instagram.com/p/%20%22couple%20selfie%22%20asian\n\nFinal URL: https://www.google.com/search?q=site:instagram.com/p/%20%22couple%20selfie%22%20asian&sei=67Isa6mlHf7qkvQPt4uAoAo\n\nMarkdow"
+ }
+}
