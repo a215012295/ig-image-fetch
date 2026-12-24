@@ -1,0 +1,21 @@
+name: tt_probe11
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: pip install -q yt-dlp imageio-ffmpeg
+      - name: Collect TikTok frames
+        run: python tt_probe11.py
+      - name: Commit result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing"; else git commit -m "chore: tt_probe11 [skip ci]"; git push; fi
