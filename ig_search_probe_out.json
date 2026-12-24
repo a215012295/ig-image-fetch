@@ -1,0 +1,40 @@
+{
+ "topsearch_web": {
+  "err": "HTTP Error 404: Not Found"
+ },
+ "topsearch_api": {
+  "err": "HTTP Error 404: Not Found"
+ },
+ "fbsearch": {
+  "err": "HTTP Error 404: Not Found"
+ },
+ "explore_kw": {
+  "status": 200,
+  "len": 452622,
+  "sc": 0,
+  "sc_sample": [],
+  "head": "<!DOCTYPE html><html class=\"_9dls _ar44\" lang=\"en\" dir=\"ltr\"><head><link data-default-icon=\"https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp\" rel=\"icon\" sizes=\"192x192\" href=\"https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp\" /><meta name=\"bingbot\" content=\"noarchive\" /><m"
+ },
+ "tag_api": {
+  "err": "HTTP Error 404: Not Found"
+ },
+ "tag_page": {
+  "status": 200,
+  "len": 449415,
+  "sc": 0,
+  "sc_sample": [],
+  "head": "<!DOCTYPE html><html class=\"_9dls _ar44\" lang=\"en\" dir=\"ltr\"><head><link data-default-icon=\"https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp\" rel=\"icon\" sizes=\"192x192\" href=\"https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp\" /><meta name=\"bingbot\" content=\"noarchive\" /><m"
+ },
+ "profile_api": {
+  "err": "HTTP Error 429: Too Many Requests"
+ },
+ "oembed": {
+  "status": 200,
+  "len": 9662,
+  "sc": 1,
+  "sc_sample": [
+   "DEG_4mOJ9vY"
+  ],
+  "head": "{\"version\":\"1.0\",\"title\":\"\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\n\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\u2800\\n\\n\\ud835\\udde6\\ud835\\ude01\\ud835\\ude02\\ud835\\uddf1\\ud835\\uddf6\\ud835\\uddfc \\ud"
+ }
+}
