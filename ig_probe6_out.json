@@ -1,0 +1,32 @@
+{
+ "gb_tag_selfie": {
+  "err": "HTTP Error 429: Too Many Requests"
+ },
+ "gb_tag_asian": {
+  "err": "HTTP Error 429: Too Many Requests"
+ },
+ "gb_tag_korean": {
+  "err": "HTTP Error 429: Too Many Requests"
+ },
+ "gb_profile": {
+  "err": "HTTP Error 429: Too Many Requests"
+ },
+ "gb_popular": {
+  "status": 200,
+  "len": 484448,
+  "final": "https://www.instagram.com/popular/asian_couple_selfie/",
+  "shortcodes": 0,
+  "sample": [],
+  "cdn": 629,
+  "login": false
+ },
+ "jina_popular": {
+  "status": 200,
+  "len": 207,
+  "final": "https://r.jina.ai/https://www.instagram.com/popular/asian_couple_selfie/",
+  "shortcodes": 0,
+  "sample": [],
+  "cdn": 0,
+  "login": false
+ }
+}
