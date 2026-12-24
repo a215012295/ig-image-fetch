@@ -1,0 +1,10 @@
+name: lemon8_inspect
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run inspect
+        run: python lemon8_inspect.py
