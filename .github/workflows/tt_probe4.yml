@@ -1,0 +1,14 @@
+name: tt_probe4
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: pip install -q yt-dlp imageio-ffmpeg
+      - name: Probe
+        run: python tt_probe4.py
