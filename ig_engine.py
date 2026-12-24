@@ -64,7 +64,9 @@ def discover(task):
                     'comment_count': p.comment_count, 'caption': p.caption,
                     'alt_text': p.alt_text,
                     'media_urls': json.loads(p.media_urls_json or '[]'),
-                    'taken_at': p.taken_at,
+                    'posted_at': p.posted_at,
+                    'hashtags': json.loads(p.hashtags_json or '[]'),
+                    'media_count': p.media_count,
                 })
             # 同作者时间线帖子链接（含封面）
             links = re.findall(
