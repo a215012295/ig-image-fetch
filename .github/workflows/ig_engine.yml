@@ -1,0 +1,20 @@
+name: ig_engine
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: pip install -q beautifulsoup4 soupsieve
+      - name: run
+        run: python ig_engine.py
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing"; else git commit -m "chore: ig_engine [skip ci]" && git push; fi
