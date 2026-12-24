@@ -1,0 +1,18 @@
+name: IgOembedBatch
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch oembed images
+        run: python ig_oembed_batch.py
+      - name: Commit result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ig_oembed_meta.json ig_hd
+          if git diff --cached --quiet; then echo "nothing"; else git commit -m "chore: ig oembed batch [skip ci]"; git push; fi
