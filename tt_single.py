@@ -3,12 +3,12 @@
 import os, json, subprocess, time
 import yt_dlp, imageio_ffmpeg, cv2
 
-URL = 'https://www.tiktok.com/@liangzi.25/video/7677909868111531282'
-VID = '7677909868111531282'
+URL = 'https://www.tiktok.com/@aries_8248/video/7722068056817667334'
+VID = '7722068056817667334'
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 cv2.setNumThreads(1)
-prefix = 'tt_single_' + VID
-fdir = 'tt_single_frames'
+prefix = 'tt_single2_' + VID
+fdir = 'tt_single_frames2'
 os.makedirs(fdir, exist_ok=True)
 
 t0 = time.time()
@@ -30,7 +30,7 @@ for ext in ('mp4', 'webm', 'mov'):
         mp4 = p
         break
 if not mp4:
-    json.dump({'error': 'download_failed'}, open('tt_single_out.json', 'w', encoding='utf-8'))
+    json.dump({'error': 'download_failed'}, open('tt_single2_out.json', 'w', encoding='utf-8'))
     print('SINGLE_FAIL', flush=True)
     raise SystemExit(1)
 
@@ -40,11 +40,11 @@ print('DOWNLOADED', mp4, os.path.getsize(mp4), 'dur', dur,
 
 CASC = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
 frames = []
-# 每 ~0.35 秒抽一帧，上限 24 帧
-step = max(0.25, min(0.4, dur / 22))
-t = 0.15
+# 每 ~0.25 秒抽一帧，上限 36 帧
+step = max(0.20, min(0.30, dur / 34))
+t = 0.10
 k = 0
-while t < dur - 0.05 and k < 24:
+while t < dur - 0.05 and k < 36:
     fp = '%s/%s_%02d.jpg' % (fdir, VID, k)
     r = subprocess.run([FFMPEG, '-y', '-loglevel', 'error', '-ss', str(round(t, 3)),
                         '-i', mp4, '-frames:v', '1', '-vf', 'scale=720:-2',
@@ -68,5 +68,5 @@ out = {'url': URL, 'id': VID, 'file': mp4, 'size': os.path.getsize(mp4),
        'duration': dur, 'desc': (info.get('description') or '')[:500],
        'like': info.get('like_count'), 'view': info.get('view_count'),
        'frames': frames}
-json.dump(out, open('tt_single_out.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+json.dump(out, open('tt_single2_out.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('SINGLE_DONE', len(frames), 'frames', 'elapsed', round(time.time() - t0), flush=True)
