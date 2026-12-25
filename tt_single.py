@@ -57,7 +57,7 @@ for label, extra in clients:
 if not mp4_ready():
     try:
         opts = {'quiet': True, 'no_warnings': True, 'extract_flat': True,
-                'playlistend': 120, 'socket_timeout': 25, 'retries': 2}
+                'playlistend': 600, 'socket_timeout': 20, 'retries': 2}
         with yt_dlp.YoutubeDL(opts) as ydl:
             pl = ydl.extract_info('https://www.tiktok.com/@' + ACC, download=False)
         ents = (pl or {}).get('entries') or []
