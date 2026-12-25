@@ -57,9 +57,9 @@ for label, extra in clients:
 if not mp4_ready():
     try:
         opts = {'quiet': True, 'no_warnings': True, 'extract_flat': True,
-                'playlistend': 60, 'socket_timeout': 25, 'retries': 2}
+                'playlistend': 120, 'socket_timeout': 25, 'retries': 2}
         with yt_dlp.YoutubeDL(opts) as ydl:
-            pl = ydl.extract_info('https://www.tiktok.com/@' + ACC + '/videos', download=False)
+            pl = ydl.extract_info('https://www.tiktok.com/@' + ACC, download=False)
         ents = (pl or {}).get('entries') or []
         hit = None
         for e in ents:
@@ -68,7 +68,9 @@ if not mp4_ready():
                 break
         print('PROFILE entries', len(ents), 'hit', bool(hit), flush=True)
         if hit:
-            ydl_try('from profile', hit.get('url') or URL)
+            u = hit.get('url') or URL
+            if not ydl_try('from profile best', u):
+                ydl_try('from profile worst', u, {'format': 'worst[ext=mp4]/worst'})
     except Exception as e:
         print('PROFILE ERR', type(e).__name__, str(e)[:180], flush=True)
 
