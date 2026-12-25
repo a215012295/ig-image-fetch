@@ -4,8 +4,10 @@ import os, json, re, subprocess, time, urllib.request, urllib.parse, html as htm
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import yt_dlp, imageio_ffmpeg, cv2
 
+cv2.setNumThreads(1)  # 避免多线程 Haar 检测触发 SIGSEGV
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 CASC = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
+CV_LOCK = __import__('threading').Lock()
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
 
 # 上一批已入选账号，本轮完全排除
@@ -94,7 +96,8 @@ def face_score(path):
         return 0
     h, w = im.shape[:2]
     gray = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
-    faces = CASC.detectMultiScale(gray, scaleFactor=1.08, minNeighbors=4, minSize=(55, 55))
+    with CV_LOCK:
+        faces = CASC.detectMultiScale(gray, scaleFactor=1.08, minNeighbors=4, minSize=(55, 55))
     best = 0
     for (x, y, fw, fh) in faces:
         rh, rw = fh / h, fw / w
@@ -174,14 +177,14 @@ def one_video(item):
 
 
 feeds = {}
-with ThreadPoolExecutor(max_workers=10) as ex:
+with ThreadPoolExecutor(max_workers=8) as ex:
     for acc, ents in ex.map(feed, ACCOUNTS):
         feeds[acc] = ents
         print('FEED', acc, len(ents), flush=True)
 tasks = [(acc, e) for acc, ents in feeds.items() for e in ents if (acc, e.get('id')) not in seen]
 print('TASKS', len(tasks), 'elapsed', round(time.time() - t00), flush=True)
 done = 0
-with ThreadPoolExecutor(max_workers=10) as ex:
+with ThreadPoolExecutor(max_workers=6) as ex:
     futs = [ex.submit(one_video, t) for t in tasks]
     for f in as_completed(futs):
         r = f.result()
@@ -197,6 +200,10 @@ with ThreadPoolExecutor(max_workers=10) as ex:
         if done % 50 == 0:
             print('PROGRESS', done, '/', len(tasks), 'videos', len(out['videos']),
                   'frames', len(out['frames']), 'elapsed', round(time.time() - t00), flush=True)
+        if done % 100 == 0:
+            with lock:
+                json.dump(out, open('tt_plain3_out.json', 'w', encoding='utf-8'),
+                          ensure_ascii=False, indent=1)
 
 json.dump(out, open('tt_plain3_out.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('PLAIN3_DONE videos', len(out['videos']), 'frames', len(out['frames']),
